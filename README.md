@@ -1,6 +1,6 @@
 # NeuroAvalia
 
-![Ilustração: monitor com a curva normal, folha de respostas e relatório](docs/imagens/capa.svg)
+![Ilustração: médica com prancheta ao lado de um monitor com a curva normal e de um relatório](docs/imagens/capa.svg)
 
 Sistema de demonstração que modela o apoio a neuropsicólogos na avaliação de adultos para TDAH, TEA e altas habilidades (AH). No fluxo demonstrado, o clínico registra as respostas de instrumentos padronizados, o sistema corrige cada um pelos critérios publicados e cruza os resultados para levantar hipóteses, inclusive de condições associadas, como a dupla excepcionalidade.
 
@@ -128,3 +128,5 @@ cd frontend && npm run check
 ## Licença
 
 Código sob a [licença MIT](LICENSE). A licença cobre só o código deste repositório. Ela não dá nenhum direito sobre os instrumentos citados, que pertencem aos seus titulares.
+
+A médica da ilustração de capa vem do [unDraw](https://undraw.co), com a cor ajustada, e segue a [licença do unDraw](https://undraw.co/license).
