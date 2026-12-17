@@ -1,0 +1,13 @@
+.vscode/
+backend/target/
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+.env
+.quarkus/
+.env.*
+!.env.example
+*.log
+.idea/
+.DS_Store
+.claude/
