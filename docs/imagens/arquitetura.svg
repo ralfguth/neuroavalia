@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="640" viewBox="0 0 1240 640">
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B2B34"/></marker></defs>
+<rect width="1240" height="640" fill="#fff"/>
+<rect x="80" y="28" width="1080" height="56" rx="10" fill="#F4F6F7" stroke="#0E6B66" stroke-width="2"/>
+<text x="620.0" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B2B34" text-anchor="middle" >Interface SvelteKit (Svelte 5, SPA estática)</text>
+<text x="620.0" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4d5f69" text-anchor="middle" >adaptador de entrada do lado do usuário, chama a API por HTTP</text>
+<line x1="200" y1="84" x2="200" y2="176" stroke="#1B2B34" stroke-width="2" marker-end="url(#seta)"/>
+<text x="208" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4d5f69" text-anchor="start" >/api/v1/instrumentos</text>
+<polygon points="200.0,180.0 321.2,250.0 321.2,390.0 200.0,460.0 78.8,390.0 78.8,250.0" fill="#DDE7EB" stroke="#0E6B66" stroke-width="3"/>
+<polygon points="200.0,230.0 277.9,275.0 277.9,365.0 200.0,410.0 122.1,365.0 122.1,275.0" fill="#fff" stroke="#0E6B66" stroke-width="2"/>
+<text x="200" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E6B66" text-anchor="middle" >REST</text>
+<text x="200" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E6B66" text-anchor="middle" >instrumento</text>
+<text x="200" y="314" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Catálogo dos</text>
+<text x="200" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >instrumentos</text>
+<text x="200" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Corretores</text>
+<text x="200" y="362" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >3 casos de uso</text>
+<line x1="620" y1="84" x2="620" y2="176" stroke="#1B2B34" stroke-width="2" marker-end="url(#seta)"/>
+<text x="628" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4d5f69" text-anchor="start" >/api/v1/avaliacoes</text>
+<polygon points="620.0,180.0 741.2,250.0 741.2,390.0 620.0,460.0 498.8,390.0 498.8,250.0" fill="#DDE7EB" stroke="#0E6B66" stroke-width="3"/>
+<polygon points="620.0,230.0 697.9,275.0 697.9,365.0 620.0,410.0 542.1,365.0 542.1,275.0" fill="#fff" stroke="#0E6B66" stroke-width="2"/>
+<text x="620" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E6B66" text-anchor="middle" >REST</text>
+<text x="620" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E6B66" text-anchor="middle" >avaliacao</text>
+<text x="620" y="314" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Avaliação</text>
+<text x="620" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Paciente</text>
+<text x="620" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Aplicação</text>
+<text x="620" y="362" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >5 casos de uso</text>
+<line x1="1040" y1="84" x2="1040" y2="176" stroke="#1B2B34" stroke-width="2" marker-end="url(#seta)"/>
+<text x="1048" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4d5f69" text-anchor="start" >/api/v1/relatorios</text>
+<polygon points="1040.0,180.0 1161.2,250.0 1161.2,390.0 1040.0,460.0 918.8,390.0 918.8,250.0" fill="#DDE7EB" stroke="#0E6B66" stroke-width="3"/>
+<polygon points="1040.0,230.0 1117.9,275.0 1117.9,365.0 1040.0,410.0 962.1,365.0 962.1,275.0" fill="#fff" stroke="#0E6B66" stroke-width="2"/>
+<text x="1040" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E6B66" text-anchor="middle" >REST</text>
+<text x="1040" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E6B66" text-anchor="middle" >prediagnostico</text>
+<text x="1040" y="314" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Motor de</text>
+<text x="1040" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >pré-diagnóstico</text>
+<text x="1040" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >Relatório</text>
+<text x="1040" y="362" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="middle" >1 caso de uso</text>
+<line x1="498.75644347017857" y1="320" x2="321.24355652982143" y2="320" stroke="#3B3F8C" stroke-width="2.5" marker-end="url(#seta)"/>
+<text x="410.0" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3B3F8C" text-anchor="middle" >ValidadorRespostas</text>
+<text x="410.0" y="305" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3B3F8C" text-anchor="middle" >→ InstrumentoFacade</text>
+<line x1="918.7564434701786" y1="320" x2="741.2435565298214" y2="320" stroke="#3B3F8C" stroke-width="2.5" marker-end="url(#seta)"/>
+<text x="830.0" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3B3F8C" text-anchor="middle" >FonteDadosAvaliacao</text>
+<text x="830.0" y="305" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3B3F8C" text-anchor="middle" >→ AvaliacaoFacade</text>
+<path d="M1040 460 C1040 620 200 620 200 464" stroke="#3B3F8C" stroke-width="2.5" fill="none" marker-end="url(#seta)"/>
+<text x="870" y="596" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#3B3F8C" text-anchor="middle" >FonteDadosAvaliacao → InstrumentoFacade (lê os resultados corrigidos)</text>
+<line x1="620" y1="460" x2="620" y2="482" stroke="#1B2B34" stroke-width="2" marker-end="url(#seta)"/>
+<text x="632" y="474" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1B2B34" text-anchor="start" >AvaliacaoRepository</text>
+<path d="M550 490 v40 a70 12 0 0 0 140 0 v-40" fill="#F4F6F7" stroke="#0E6B66" stroke-width="2"/><ellipse cx="620" cy="490" rx="70" ry="12" fill="#fff" stroke="#0E6B66" stroke-width="2"/>
+<text x="620" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2B34" text-anchor="middle" >PostgreSQL</text>
+<text x="620" y="535" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4d5f69" text-anchor="middle" >Panache, JSONB</text>
+<polygon points="98.0,576.0 110.1,583.0 110.1,597.0 98.0,604.0 85.9,597.0 85.9,583.0" fill="#DDE7EB" stroke="#0E6B66" stroke-width="2"/>
+<text x="120" y="594" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="start" >adaptadores</text>
+<polygon points="222.0,576.0 234.1,583.0 234.1,597.0 222.0,604.0 209.9,597.0 209.9,583.0" fill="#fff" stroke="#0E6B66" stroke-width="2"/>
+<text x="244" y="594" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1B2B34" text-anchor="start" >núcleo sem Quarkus</text>
+</svg>
