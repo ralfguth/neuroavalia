@@ -1,0 +1,9 @@
+package br.com.neuroavalia.prediagnostico.core.domain.model;
+
+public enum TipoAlerta {
+	DISCREPANCIA_COGNITIVA,
+	POSSIVEL_MASCARAMENTO_TDAH,
+	RASTREIO_TDAH_NAO_CONFIRMADO_COM_AH,
+	RASTREIO_TEA_NAO_CONFIRMADO_COM_AH,
+	AQ_ELEVADO_COM_AH
+}
